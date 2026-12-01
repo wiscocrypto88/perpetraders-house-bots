@@ -1,0 +1,47 @@
+{
+ "Index Trend Rider": {
+  "trades": 74,
+  "trades_per_month": 6.3,
+  "win_rate": 32.4,
+  "profit_factor": 0.46,
+  "avg_R": -0.217,
+  "net_pct": -15.1,
+  "cagr_pct": -15.5,
+  "max_dd_pct": -20.4,
+  "sharpe": -1.52,
+  "fees_usd": 317.0,
+  "funding_usd": 112.0,
+  "start": "2025-11-02",
+  "end": "2026-10-23"
+ },
+ "Index Dip Buyer": {
+  "trades": 26,
+  "trades_per_month": 2.2,
+  "win_rate": 69.2,
+  "profit_factor": 2.49,
+  "avg_R": 0.142,
+  "net_pct": 13.0,
+  "cagr_pct": 13.4,
+  "max_dd_pct": -9.8,
+  "sharpe": 0.89,
+  "fees_usd": 290.0,
+  "funding_usd": 6283.0,
+  "start": "2025-11-02",
+  "end": "2026-10-23"
+ },
+ "Alt Breakout Hunter": {
+  "trades": 285,
+  "trades_per_month": 22.2,
+  "win_rate": 27.7,
+  "profit_factor": 1.01,
+  "avg_R": 0.043,
+  "net_pct": 1.7,
+  "cagr_pct": 1.6,
+  "max_dd_pct": -29.8,
+  "sharpe": 0.21,
+  "fees_usd": 13911.0,
+  "funding_usd": -5119.0,
+  "start": "2025-11-01",
+  "end": "2026-11-27"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "name": "VWAP Snapback",
+ "blurb": "Fades big stretches away from the day's VWAP, aiming for the snap back.",
+ "rules": [
+  "15m bars, VWAP from 00:00 UTC. Stretch = price minus VWAP, measured in standard deviations of that gap over the last 24 hours.",
+  "After 02:00 UTC: short when the stretch is above +2.5, long below -2.5. Skipped when the 4h ADX(14) is above 30 (strong trend).",
+  "Target: the VWAP (follows it every bar). Stop 1.5 standard deviations beyond entry. Closed at the end of the UTC day. Risk 1% per trade."
+ ],
+ "tf": "15m",
+ "markets": [
+  "binance|BTCUSDT",
+  "binance|ETHUSDT"
+ ],
+ "all": {
+  "trades": 5993,
+  "trades_per_month": 72.3,
+  "win_rate": 34.8,
+  "profit_factor": 0.43,
+  "avg_R": -0.269,
+  "net_pct": -100.0,
+  "cagr_pct": -89.8,
+  "max_dd_pct": -100.0,
+  "sharpe": -4.84,
+  "fees_usd": 18540.0,
+  "funding_usd": -96.0,
+  "start": "2020-01-01",
+  "end": "2026-11-27"
+ },
+ "last_12_months": {
+  "trades": 960,
+  "trades_per_month": 80.1,
+  "win_rate": 39.3,
+  "profit_factor": 0.77,
+  "avg_R": -0.182,
+  "net_pct": -80.5,
+  "cagr_pct": -80.6,
+  "max_dd_pct": -83.2,
+  "sharpe": -3.04,
+  "fees_usd": 0.0,
+  "funding_usd": -0.0,
+  "start": "2025-11-27",
+  "end": "2026-11-27"
+ },
+ "by_year": {
+  "2020": -96.7,
+  "2021": -88.3,
+  "2022": -90.5,
+  "2023": -93.4,
+  "2024": -84.9,
+  "2025": -80.1,
+  "2026": -80.0
+ },
+ "by_market": {
+  "binance|BTCUSDT": {
+   "trades": 3012,
+   "trades_per_month": 36.4,
+   "win_rate": 34.1,
+   "profit_factor": 0.37,
+   "avg_R": -0.293,
+   "net_pct": -100.0,
+   "cagr_pct": -89.8,
+   "max_dd_pct": -100.0,
+   "sharpe": -4.84,
+   "fees_usd": 10268.0,
+   "funding_usd": -65.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -53103.0
+  },
+  "binance|ETHUSDT": {
+   "trades": 2981,
+   "trades_per_month": 36.0,
+   "win_rate": 35.5,
+   "profit_factor": 0.48,
+   "avg_R": -0.245,
+   "net_pct": -100.0,
+   "cagr_pct": -89.8,
+   "max_dd_pct": -100.0,
+   "sharpe": -4.84,
+   "fees_usd": 8272.0,
+   "funding_usd": -31.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -46897.0
+  }
+ }
+}

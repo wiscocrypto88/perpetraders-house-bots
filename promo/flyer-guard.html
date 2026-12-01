@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Guard Flyer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root { --ink:#0d1117; --panel:#151b23; --line:#263040; --fg:#e8edf3; --muted:#8e9aab; --accent:#48c9b0;
+  --gold:#e0b44c; --orange:#e8873a; --red:#e5737a;
+  --display:"Archivo","Arial Narrow",sans-serif; --mono:"JetBrains Mono",Consolas,monospace; }
+* { box-sizing:border-box; margin:0; }
+html, body { width:1080px; height:1350px; background:var(--ink); color:var(--fg); font-family:var(--display); overflow:hidden; }
+.f { width:1080px; height:1350px; padding:56px 72px 48px; display:flex; flex-direction:column; gap:26px; position:relative; }
+.f::before { content:""; position:absolute; inset:0; background:
+  radial-gradient(720px 440px at 96% 4%, rgba(72,201,176,.14), transparent 70%),
+  repeating-linear-gradient(0deg, transparent 0 59px, rgba(255,255,255,.025) 59px 60px); pointer-events:none; }
+.f > * { position:relative; }
+.top { display:flex; justify-content:space-between; align-items:baseline; }
+.brand { font-stretch:122%; font-weight:800; font-size:30px; letter-spacing:.04em; }
+.tag { font-family:var(--mono); font-size:17px; letter-spacing:.16em; color:var(--accent); text-transform:uppercase; }
+h1 { font-stretch:108%; font-weight:800; font-size:78px; line-height:1; letter-spacing:-.015em; }
+h1 em { font-style:normal; color:var(--accent); }
+.lede { font-size:24px; line-height:1.4; color:var(--muted); max-width:900px; }
+.meter { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:22px 26px; display:grid; gap:14px; }
+.meter .row { display:grid; grid-template-columns:220px 1fr 150px; gap:18px; align-items:center; }
+.meter b { font-size:21px; font-weight:650; }
+.meter span { font-family:var(--mono); font-size:20px; text-align:right; }
+.bar { height:16px; border-radius:8px; background:#222b38; position:relative; overflow:hidden; }
+.bar i { position:absolute; inset:0 auto 0 0; border-radius:8px; }
+.cap { font-family:var(--mono); font-size:14px; color:var(--muted); letter-spacing:.08em; text-transform:uppercase; }
+.grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+.card { border:1px solid var(--line); border-radius:14px; padding:16px 20px; }
+.card h3 { font-size:24px; font-weight:700; margin-bottom:4px; }
+.card p { font-size:18px; color:var(--muted); line-height:1.35; }
+.safe { display:flex; gap:12px; flex-wrap:wrap; }
+.safe span { font-family:var(--mono); font-size:16px; border:1px dashed var(--line); border-radius:999px; padding:8px 16px; color:var(--fg); }
+.safe span::before { content:"✓ "; color:var(--accent); }
+.cta { display:flex; justify-content:space-between; align-items:center; background:var(--accent); color:var(--ink); border-radius:16px; padding:20px 26px; }
+.cta b { font-size:30px; font-weight:800; font-stretch:110%; }
+.cta span { font-family:var(--mono); font-size:17px; font-weight:600; }
+.fine { margin-top:auto; font-size:13.5px; color:var(--muted); line-height:1.45; }
+</style></head>
+<body><div class="f">
+  <div class="top"><div class="brand">PERPETRADERS</div><div class="tag">Guard · free for MFP traders</div></div>
+  <h1>Know your room<br><em>before you trade.</em></h1>
+  <p class="lede">A free risk co-pilot and auto-journal for your MyFundedPerps accounts. It watches your loss limits live, warns you before you get close, and logs every trade for you.</p>
+  <div class="meter">
+    <div class="cap">Live room meters · every account</div>
+    <div class="row"><b>Daily loss room</b><div class="bar"><i style="width:62%;background:var(--accent)"></i></div><span>$1,240 left</span></div>
+    <div class="row"><b>Max drawdown room</b><div class="bar"><i style="width:38%;background:var(--gold)"></i></div><span>$1,900 left</span></div>
+    <div class="row"><b>Hard-stop line</b><div class="bar"><i style="width:10%;background:var(--red)"></i></div><span>at 10%</span></div>
+  </div>
+  <div class="grid">
+    <div class="card"><h3>Warnings that reach you</h3><p>Gold at 50% room, orange at 25%, red at the limit. On screen, with sound, or in your own Discord.</p></div>
+    <div class="card"><h3>Pre-trade check</h3><p>Pick a size and stop: it shows what a stop-out costs, fees included, and the biggest size that fits.</p></div>
+    <div class="card"><h3>Auto-journal</h3><p>Every closed trade saved with P&amp;L, fees and hold time. Stats by day, by hour, all time.</p></div>
+    <div class="card"><h3>Trade replay</h3><p>Replay any trade on MFP's own price history: entry, exit, and how far it went for and against you.</p></div>
+    <div class="card"><h3>Share videos</h3><p>Attach MFP's trade video and paste it straight into Discord or X.</p></div>
+    <div class="card"><h3>Optional hard stop</h3><p>Off by default. Turn it on and it closes everything once if your daily room runs out.</p></div>
+  </div>
+  <div class="safe"><span>Runs on your own PC</span><span>Read-only API key</span><span>Key stays on your PC</span><span>Free</span></div>
+  <div class="cta"><b>Get the Guard</b><span>Free in the Perpetraders Discord</span></div>
+  <p class="fine">Perpetraders Guard is a community tool that uses the official MyFundedPerps API. It doesn't pick trades and doesn't promise passes. The hard stop closes at market, so in a fast move fills can be worse than the trigger. Meter values shown are an example. Not financial advice.</p>
+</div></body></html>

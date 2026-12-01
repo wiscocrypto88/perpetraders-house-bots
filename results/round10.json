@@ -1,0 +1,685 @@
+{
+ "Trend Rider 15m": {
+  "normal": {
+   "design": {
+    "trades": 11588,
+    "trades_per_month": 165.6,
+    "win_rate": 31.9,
+    "profit_factor": 0.93,
+    "avg_R": -0.033,
+    "net_pct": -99.1,
+    "cagr_pct": -55.6,
+    "max_dd_pct": -99.2,
+    "sharpe": -0.87,
+    "fees_usd": 182937.0,
+    "funding_usd": 984.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": 0.03,
+    "by_market": {
+     "binance|BTCUSDT": -60543.0,
+     "binance|ETHUSDT": -63542.0,
+     "binance|SOLUSDT": 24966.0
+    },
+    "by_year": {
+     "2020": -67.5,
+     "2021": 66.1,
+     "2022": -24.8,
+     "2023": -90.6,
+     "2024": -77.1,
+     "2025": 1.1
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 11588,
+    "trades_per_month": 165.6,
+    "win_rate": 32.7,
+    "profit_factor": 0.98,
+    "avg_R": -0.001,
+    "net_pct": -70.2,
+    "cagr_pct": -18.7,
+    "max_dd_pct": -92.8,
+    "sharpe": 0.01,
+    "fees_usd": 275746.0,
+    "funding_usd": 1048.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": 0.03,
+    "by_market": {
+     "binance|BTCUSDT": -74297.0,
+     "binance|ETHUSDT": -84860.0,
+     "binance|SOLUSDT": 88976.0
+    },
+    "by_year": {
+     "2020": -48.8,
+     "2021": 137.7,
+     "2022": 29.5,
+     "2023": -76.5,
+     "2024": -56.1,
+     "2025": 82.9
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  }
+ },
+ "Asia Open Fade": {
+  "normal": {
+   "design": {
+    "trades": 6126,
+    "trades_per_month": 87.5,
+    "win_rate": 47.7,
+    "profit_factor": 1.01,
+    "avg_R": null,
+    "net_pct": 32.6,
+    "cagr_pct": 5.0,
+    "max_dd_pct": -66.0,
+    "sharpe": 0.31,
+    "fees_usd": 225177.0,
+    "funding_usd": 0.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": NaN,
+    "by_market": {
+     "binance|BTCUSDT": -29585.0,
+     "binance|ETHUSDT": 22550.0,
+     "binance|SOLUSDT": 39600.0
+    },
+    "by_year": {
+     "2020": 4.6,
+     "2021": 125.4,
+     "2022": -24.7,
+     "2023": -13.2,
+     "2024": 21.0,
+     "2025": -28.9
+    }
+   },
+   "design_pass": false,
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 6126,
+    "trades_per_month": 87.5,
+    "win_rate": 49.0,
+    "profit_factor": 1.05,
+    "avg_R": null,
+    "net_pct": 144.6,
+    "cagr_pct": 16.6,
+    "max_dd_pct": -50.4,
+    "sharpe": 0.69,
+    "fees_usd": 153932.0,
+    "funding_usd": 0.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": NaN,
+    "by_market": {
+     "binance|BTCUSDT": -4360.0,
+     "binance|ETHUSDT": 60989.0,
+     "binance|SOLUSDT": 87945.0
+    },
+    "by_year": {
+     "2020": 13.8,
+     "2021": 151.4,
+     "2022": -16.0,
+     "2023": -3.2,
+     "2024": 35.0,
+     "2025": -22.2
+    }
+   },
+   "design_pass": false,
+   "pass": false
+  }
+ },
+ "Asia Open Fade (Half Size)": {
+  "normal": {
+   "design": {
+    "trades": 6126,
+    "trades_per_month": 87.5,
+    "win_rate": 47.7,
+    "profit_factor": 1.03,
+    "avg_R": null,
+    "net_pct": 21.8,
+    "cagr_pct": 3.4,
+    "max_dd_pct": -39.6,
+    "sharpe": 0.31,
+    "fees_usd": 84993.0,
+    "funding_usd": 0.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": NaN,
+    "by_market": {
+     "binance|BTCUSDT": -9329.0,
+     "binance|ETHUSDT": 10341.0,
+     "binance|SOLUSDT": 20757.0
+    },
+    "by_year": {
+     "2020": 2.9,
+     "2021": 53.4,
+     "2022": -12.2,
+     "2023": -6.3,
+     "2024": 10.7,
+     "2025": -15.3
+    }
+   },
+   "design_pass": false,
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 6126,
+    "trades_per_month": 87.5,
+    "win_rate": 49.0,
+    "profit_factor": 1.07,
+    "avg_R": null,
+    "net_pct": 65.4,
+    "cagr_pct": 9.0,
+    "max_dd_pct": -28.0,
+    "sharpe": 0.69,
+    "fees_usd": 49725.0,
+    "funding_usd": 0.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": NaN,
+    "by_market": {
+     "binance|BTCUSDT": 3293.0,
+     "binance|ETHUSDT": 25150.0,
+     "binance|SOLUSDT": 36956.0
+    },
+    "by_year": {
+     "2020": 7.3,
+     "2021": 62.0,
+     "2022": -7.3,
+     "2023": -1.0,
+     "2024": 17.0,
+     "2025": -11.3
+    }
+   },
+   "design_pass": true,
+   "holdout": {
+    "trades": 1173,
+    "trades_per_month": 91.3,
+    "win_rate": 52.3,
+    "profit_factor": 1.32,
+    "avg_R": null,
+    "net_pct": 22.3,
+    "cagr_pct": 20.7,
+    "max_dd_pct": -7.6,
+    "sharpe": 1.96,
+    "fees_usd": 10385.0,
+    "funding_usd": 0.0,
+    "start": "2025-11-01",
+    "end": "2026-11-27"
+   },
+   "pass": "True"
+  }
+ },
+ "Trend Pullback 5m": {
+  "normal": {
+   "design": {
+    "trades": 59997,
+    "trades_per_month": 857.4,
+    "win_rate": 37.4,
+    "profit_factor": 0.78,
+    "avg_R": -0.149,
+    "net_pct": -100.0,
+    "cagr_pct": -100.0,
+    "max_dd_pct": -100.0,
+    "sharpe": -7.08,
+    "fees_usd": 62142.0,
+    "funding_usd": 357.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.047,
+    "by_market": {
+     "binance|ADAUSDT": -8717.0,
+     "binance|AVAXUSDT": -44.0,
+     "binance|BNBUSDT": -16131.0,
+     "binance|BTCUSDT": -22452.0,
+     "binance|DOGEUSDT": -300.0,
+     "binance|ETHUSDT": -6814.0,
+     "binance|LINKUSDT": -9586.0,
+     "binance|LTCUSDT": -14150.0,
+     "binance|SOLUSDT": -88.0,
+     "binance|XRPUSDT": -21718.0
+    },
+    "by_year": {
+     "2020": -99.7,
+     "2021": -99.7,
+     "2022": -100.0,
+     "2023": -100.0,
+     "2024": -100.0,
+     "2025": -100.0
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 59997,
+    "trades_per_month": 857.4,
+    "win_rate": 37.9,
+    "profit_factor": 0.84,
+    "avg_R": -0.098,
+    "net_pct": -100.0,
+    "cagr_pct": -99.6,
+    "max_dd_pct": -100.0,
+    "sharpe": -4.76,
+    "fees_usd": 44343.0,
+    "funding_usd": 235.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.047,
+    "by_market": {
+     "binance|ADAUSDT": -7114.0,
+     "binance|AVAXUSDT": 45.0,
+     "binance|BNBUSDT": -18571.0,
+     "binance|BTCUSDT": -21611.0,
+     "binance|DOGEUSDT": -106.0,
+     "binance|ETHUSDT": -7082.0,
+     "binance|LINKUSDT": -9015.0,
+     "binance|LTCUSDT": -15450.0,
+     "binance|SOLUSDT": -268.0,
+     "binance|XRPUSDT": -20827.0
+    },
+    "by_year": {
+     "2020": -98.1,
+     "2021": -98.3,
+     "2022": -99.5,
+     "2023": -99.9,
+     "2024": -99.6,
+     "2025": -99.7
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  }
+ },
+ "Squeeze Breakout 5m": {
+  "normal": {
+   "design": {
+    "trades": 14932,
+    "trades_per_month": 213.4,
+    "win_rate": 34.6,
+    "profit_factor": 0.81,
+    "avg_R": -0.275,
+    "net_pct": -100.0,
+    "cagr_pct": -99.4,
+    "max_dd_pct": -100.0,
+    "sharpe": -7.76,
+    "fees_usd": 125037.0,
+    "funding_usd": -324.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.073,
+    "by_market": {
+     "binance|BTCUSDT": -88783.0,
+     "binance|ETHUSDT": -11295.0,
+     "binance|SOLUSDT": 77.0
+    },
+    "by_year": {
+     "2020": -96.6,
+     "2021": -99.6,
+     "2022": -99.9,
+     "2023": -99.9,
+     "2024": -99.5,
+     "2025": -92.9
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 14932,
+    "trades_per_month": 213.4,
+    "win_rate": 35.3,
+    "profit_factor": 0.88,
+    "avg_R": -0.174,
+    "net_pct": -100.0,
+    "cagr_pct": -96.6,
+    "max_dd_pct": -100.0,
+    "sharpe": -5.04,
+    "fees_usd": 102867.0,
+    "funding_usd": -236.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.073,
+    "by_market": {
+     "binance|BTCUSDT": -100473.0,
+     "binance|ETHUSDT": -2426.0,
+     "binance|SOLUSDT": 2899.0
+    },
+    "by_year": {
+     "2020": -86.1,
+     "2021": -98.4,
+     "2022": -99.0,
+     "2023": -99.1,
+     "2024": -96.1,
+     "2025": -63.5
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  }
+ },
+ "Momentum Burst 5m": {
+  "normal": {
+   "design": {
+    "trades": 18530,
+    "trades_per_month": 264.8,
+    "win_rate": 28.4,
+    "profit_factor": 0.81,
+    "avg_R": -0.214,
+    "net_pct": -100.0,
+    "cagr_pct": -96.4,
+    "max_dd_pct": -100.0,
+    "sharpe": -4.01,
+    "fees_usd": 93407.0,
+    "funding_usd": -223.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.034,
+    "by_market": {
+     "binance|ADAUSDT": -18267.0,
+     "binance|AVAXUSDT": -326.0,
+     "binance|BNBUSDT": -17427.0,
+     "binance|BTCUSDT": -18109.0,
+     "binance|DOGEUSDT": -9134.0,
+     "binance|ETHUSDT": -2318.0,
+     "binance|LINKUSDT": -15134.0,
+     "binance|LTCUSDT": -8077.0,
+     "binance|SOLUSDT": -532.0,
+     "binance|XRPUSDT": -10676.0
+    },
+    "by_year": {
+     "2020": -92.4,
+     "2021": -17.3,
+     "2022": -99.3,
+     "2023": -99.9,
+     "2024": -97.5,
+     "2025": -73.6
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 18530,
+    "trades_per_month": 264.8,
+    "win_rate": 28.8,
+    "profit_factor": 0.92,
+    "avg_R": -0.124,
+    "net_pct": -100.0,
+    "cagr_pct": -86.7,
+    "max_dd_pct": -100.0,
+    "sharpe": -2.32,
+    "fees_usd": 112079.0,
+    "funding_usd": -126.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.034,
+    "by_market": {
+     "binance|ADAUSDT": -26260.0,
+     "binance|AVAXUSDT": -2922.0,
+     "binance|BNBUSDT": -19663.0,
+     "binance|BTCUSDT": -55.0,
+     "binance|DOGEUSDT": -30175.0,
+     "binance|ETHUSDT": 19566.0,
+     "binance|LINKUSDT": -18550.0,
+     "binance|LTCUSDT": -9304.0,
+     "binance|SOLUSDT": -5082.0,
+     "binance|XRPUSDT": -7553.0
+    },
+    "by_year": {
+     "2020": -71.7,
+     "2021": 57.4,
+     "2022": -96.9,
+     "2023": -98.9,
+     "2024": -92.3,
+     "2025": -35.6
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  }
+ },
+ "Liquidation Snapback 5m": {
+  "normal": {
+   "design": {
+    "trades": 14161,
+    "trades_per_month": 202.4,
+    "win_rate": 60.6,
+    "profit_factor": 0.56,
+    "avg_R": -0.088,
+    "net_pct": -99.8,
+    "cagr_pct": -65.5,
+    "max_dd_pct": -99.8,
+    "sharpe": -6.76,
+    "fees_usd": 69655.0,
+    "funding_usd": -48.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.028,
+    "by_market": {
+     "binance|ADAUSDT": -10176.0,
+     "binance|AVAXUSDT": -3993.0,
+     "binance|BNBUSDT": -12797.0,
+     "binance|BTCUSDT": -19516.0,
+     "binance|DOGEUSDT": -11442.0,
+     "binance|ETHUSDT": -7340.0,
+     "binance|LINKUSDT": -4108.0,
+     "binance|LTCUSDT": -11738.0,
+     "binance|SOLUSDT": -4996.0,
+     "binance|XRPUSDT": -13690.0
+    },
+    "by_year": {
+     "2020": -64.6,
+     "2021": -29.8,
+     "2022": -71.0,
+     "2023": -86.6,
+     "2024": -55.6,
+     "2025": -52.3
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 14161,
+    "trades_per_month": 202.4,
+    "win_rate": 67.8,
+    "profit_factor": 0.69,
+    "avg_R": -0.058,
+    "net_pct": -98.4,
+    "cagr_pct": -50.7,
+    "max_dd_pct": -98.4,
+    "sharpe": -4.65,
+    "fees_usd": 52118.0,
+    "funding_usd": -30.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.028,
+    "by_market": {
+     "binance|ADAUSDT": -9129.0,
+     "binance|AVAXUSDT": -5337.0,
+     "binance|BNBUSDT": -13346.0,
+     "binance|BTCUSDT": -18426.0,
+     "binance|DOGEUSDT": -13560.0,
+     "binance|ETHUSDT": -5193.0,
+     "binance|LINKUSDT": -2879.0,
+     "binance|LTCUSDT": -11721.0,
+     "binance|SOLUSDT": -5953.0,
+     "binance|XRPUSDT": -12841.0
+    },
+    "by_year": {
+     "2020": -50.1,
+     "2021": -17.5,
+     "2022": -56.1,
+     "2023": -75.4,
+     "2024": -40.5,
+     "2025": -39.0
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  }
+ },
+ "EMA Scalper 1m": {
+  "normal": {
+   "design": {
+    "trades": 144894,
+    "trades_per_month": 2070.5,
+    "win_rate": 27.7,
+    "profit_factor": 0.67,
+    "avg_R": -0.455,
+    "net_pct": -100.0,
+    "cagr_pct": -100.0,
+    "max_dd_pct": -100.0,
+    "sharpe": -20.43,
+    "fees_usd": 105749.0,
+    "funding_usd": 205.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.083,
+    "by_market": {
+     "binance|BTCUSDT": -59808.0,
+     "binance|ETHUSDT": -40192.0,
+     "binance|SOLUSDT": 0.0
+    },
+    "by_year": {
+     "2020": -100.0,
+     "2021": -100.0,
+     "2022": -100.0,
+     "2023": -100.0,
+     "2024": -100.0,
+     "2025": -100.0
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 144894,
+    "trades_per_month": 2070.5,
+    "win_rate": 28.5,
+    "profit_factor": 0.85,
+    "avg_R": -0.269,
+    "net_pct": -100.0,
+    "cagr_pct": -100.0,
+    "max_dd_pct": -100.0,
+    "sharpe": -11.9,
+    "fees_usd": 113884.0,
+    "funding_usd": 167.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": -0.083,
+    "by_market": {
+     "binance|BTCUSDT": -72063.0,
+     "binance|ETHUSDT": -27937.0,
+     "binance|SOLUSDT": 0.0
+    },
+    "by_year": {
+     "2020": -100.0,
+     "2021": -100.0,
+     "2022": -100.0,
+     "2023": -100.0,
+     "2024": -100.0,
+     "2025": -100.0
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  }
+ },
+ "Breakout Hunter 30m": {
+  "normal": {
+   "design": {
+    "trades": 15480,
+    "trades_per_month": 221.2,
+    "win_rate": 29.9,
+    "profit_factor": 1.0,
+    "avg_R": 0.035,
+    "net_pct": -20.8,
+    "cagr_pct": -3.9,
+    "max_dd_pct": -96.0,
+    "sharpe": 0.45,
+    "fees_usd": 453314.0,
+    "funding_usd": 13460.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": 0.077,
+    "by_market": {
+     "binance|ADAUSDT": -8293.0,
+     "binance|AVAXUSDT": -18937.0,
+     "binance|BNBUSDT": 72000.0,
+     "binance|BTCUSDT": 8230.0,
+     "binance|DOGEUSDT": 137207.0,
+     "binance|ETHUSDT": 117096.0,
+     "binance|LINKUSDT": -54894.0,
+     "binance|LTCUSDT": -220280.0,
+     "binance|SOLUSDT": -54026.0,
+     "binance|XRPUSDT": 1032.0
+    },
+    "by_year": {
+     "2020": 66.4,
+     "2021": 89.1,
+     "2022": -58.5,
+     "2023": -52.8,
+     "2024": -52.0,
+     "2025": 167.2
+    }
+   },
+   "design_pass": "False",
+   "pass": false
+  },
+  "reduced": {
+   "design": {
+    "trades": 15480,
+    "trades_per_month": 221.2,
+    "win_rate": 30.1,
+    "profit_factor": 1.02,
+    "avg_R": 0.056,
+    "net_pct": 294.8,
+    "cagr_pct": 26.5,
+    "max_dd_pct": -90.3,
+    "sharpe": 0.71,
+    "fees_usd": 421097.0,
+    "funding_usd": 11360.0,
+    "start": "2020-01-01",
+    "end": "2025-10-31",
+    "R_before_costs": 0.077,
+    "by_market": {
+     "binance|ADAUSDT": -29603.0,
+     "binance|AVAXUSDT": 47252.0,
+     "binance|BNBUSDT": 130960.0,
+     "binance|BTCUSDT": 85377.0,
+     "binance|DOGEUSDT": 209603.0,
+     "binance|ETHUSDT": 205678.0,
+     "binance|LINKUSDT": -42190.0,
+     "binance|LTCUSDT": -331721.0,
+     "binance|SOLUSDT": -20328.0,
+     "binance|XRPUSDT": 39681.0
+    },
+    "by_year": {
+     "2020": 104.4,
+     "2021": 128.7,
+     "2022": -46.7,
+     "2023": -33.4,
+     "2024": -33.2,
+     "2025": 255.6
+    }
+   },
+   "design_pass": false,
+   "pass": false
+  }
+ }
+}

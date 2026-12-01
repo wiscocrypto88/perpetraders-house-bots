@@ -1,0 +1,143 @@
+<title>Reduced Fees Payoff</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow column, a trading-desk ticket: hero stat, the add-on, a per-bot ledger with paired bars, fine print. */
+:root {
+  --ink: #0d1117; --panel: #151b23; --line: #263040; --fg: #e8edf3; --muted: #8e9aab;
+  --full: #d9a35f; --reduced: #48c9b0; --neg: #e5737a;
+  --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --body: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--ink); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 880px; margin: 0 auto; padding-block: 40px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 40px; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--display); font-stretch: 112%; font-weight: 800; font-size: clamp(34px, 6.4vw, 60px); line-height: 1.02;
+  margin: 10px 0 0; text-wrap: balance; letter-spacing: -.01em; }
+h1 em { font-style: normal; color: var(--reduced); }
+.lede { color: var(--muted); max-width: 60ch; margin: 14px 0 0; font-size: 17px; }
+.hero { display: grid; gap: 22px; }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; min-width: 0; }
+.stat b { display: block; font-family: var(--mono); font-weight: 600; font-size: clamp(22px, 3.6vw, 30px); color: var(--reduced);
+  font-variant-numeric: tabular-nums; }
+.stat span { color: var(--muted); font-size: 13.5px; }
+.addon { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center;
+  border: 1px dashed var(--line); border-radius: 10px; padding: 16px 18px; }
+.toggle { width: 46px; height: 26px; border-radius: 13px; background: var(--reduced); position: relative; }
+.toggle::after { content: ""; position: absolute; top: 3px; right: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--ink); }
+.addon p { margin: 0; color: var(--muted); font-size: 14.5px; }
+.addon strong { color: var(--fg); }
+h2 { font-family: var(--display); font-stretch: 105%; font-weight: 700; font-size: 24px; margin: 0; text-wrap: balance; }
+.legend { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13.5px; color: var(--muted); margin-top: 8px; }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.ledger { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr) 6.5rem; gap: 6px 18px; align-items: center;
+  padding: 14px 0; border-bottom: 1px solid var(--line); }
+.name b { display: block; font-weight: 650; }
+.name span { font-size: 12.5px; color: var(--muted); font-family: var(--mono); }
+.bars { display: grid; gap: 5px; position: relative; min-width: 0; }
+.bar { height: 14px; position: relative; }
+.bar s { position: absolute; top: 0; height: 100%; border-radius: 3px; text-decoration: none; }
+.bar.full s { background: var(--full); }
+.bar.red s { background: var(--reduced); }
+.bar s.neg { background: var(--neg); opacity: .85; }
+.bar em { position: absolute; top: -1px; font-family: var(--mono); font-style: normal; font-size: 12px; line-height: 16px;
+  color: var(--fg); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.zero { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--muted); opacity: .5; }
+.gain { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.gain b { display: block; color: var(--reduced); font-size: 17px; }
+.gain span { font-size: 12px; color: var(--muted); }
+.since { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 520px; }
+th, td { text-align: right; padding: 10px 8px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+th { font-family: var(--mono); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 400; }
+th:first-child, td:first-child { text-align: left; }
+td.m { font-family: var(--mono); }
+td.up { color: var(--reduced); font-family: var(--mono); }
+.fine { color: var(--muted); font-size: 13px; display: grid; gap: 8px; max-width: 70ch; }
+.fine p { margin: 0; }
+.brand { font-family: var(--display); font-stretch: 118%; font-weight: 800; letter-spacing: .02em; font-size: 15px; }
+@media (max-width: 640px) {
+  .stats { grid-template-columns: 1fr; }
+  .row { grid-template-columns: minmax(0, 1fr) 6rem; }
+  .bars { grid-column: 1 / -1; grid-row: 2; }
+}
+</style>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Perpetraders House Bots · Reduced Fees add-on</div>
+      <h1>Same bots. Same trades. <em>Half the fees.</em></h1>
+      <p class="lede">We reran every house bot with the Reduced Fees add-on switched on: commissions and swap (funding) fees at half price. Over the last 12 months, every one of them did better.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>+27%</b><span>more profit on average across all 7 bots, over the full test</span></div>
+      <div class="stat"><b>up to +69%</b><span>more profit on a single bot (Turn of the Month)</span></div>
+      <div class="stat"><b>7 / 7</b><span>bots that did better with the add-on</span></div>
+    </div>
+    <div class="addon">
+      <div class="toggle" aria-hidden="true"></div>
+      <p><strong>Reduced Fees</strong>: 50% lower commissions and swap fees on the account, including after funding. Added at checkout for 10% of the challenge price ($10 minimum).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Last 12 months, $100K per bot</h2>
+    <div class="legend"><span><i style="background:var(--full)"></i>Normal fees</span><span><i style="background:var(--reduced)"></i>With Reduced Fees</span></div>
+    <div class="ledger" id="ledger"></div>
+  </section>
+
+  <section>
+    <h2>The long run: what $100K grew to</h2>
+    <div class="since">
+      <table>
+        <thead><tr><th>Bot</th><th>Tested since</th><th>Normal fees</th><th>Reduced Fees</th><th>Difference</th></tr></thead>
+        <tbody id="since"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="fine">
+    <div class="brand">PERPETRADERS</div>
+    <p>These are backtests, not live results, and past performance does not guarantee future returns. Every bot ran on its full price history with a $100,000 account: crypto bots from 2020, index and stock bots from 2010. Index perps use the S&amp;P 500 and Nasdaq-100 cash indices as stand-ins for their longer history.</p>
+    <p>Normal costs: 3 bps per side on crypto commissions (0.25 on indices, forex and stocks), 1 bp slippage per side, and 0.01% funding every 8 hours, paid by longs and received by shorts. Reduced Fees halves the commissions and the funding. Slippage stays the same. Shorts also receive half the funding in this model, so short-heavy bots gain a little less.</p>
+    <p>Alt Breakout Hunter lost money over the last 12 months with or without the add-on; the add-on cut that loss from 1.3% to 0.5%.</p>
+  </section>
+</main>
+
+<script>
+const BOTS = [
+  // name, markets, last-12-month return % (normal, reduced), $100K grew to (normal, reduced), since
+  ["Index Dip Buyer", "S&P 500 · Nasdaq-100 · 15m", 11.7, 14.0, 208800, 255200, "Nov 2010"],
+  ["Turn of the Month", "S&P 500 · Nasdaq-100 · 15m", 11.7, 13.0, 139300, 166300, "Nov 2010"],
+  ["Trend Hold", "BTC · ETH · daily", 0.5, 1.8, 429600, 477600, "Jan 2020"],
+  ["Trend Rider", "BTC · ETH · SOL · 4h", 6.4, 7.6, 288800, 306900, "Jan 2020"],
+  ["Big Tech Dip Buyer", "Apple · Amazon · Microsoft · daily", 11.3, 12.5, 212700, 249100, "Jan 2010"],
+  ["Breakout Hunter", "BTC · ETH · SOL · 4h", 13.9, 14.8, 617400, 671900, "Jan 2020"],
+  ["Alt Breakout Hunter", "7 altcoins · 4h", -1.3, -0.5, 615700, 660800, "Jan 2020"],
+];
+const LO = -2, HI = 16, pos = v => (v - LO) / (HI - LO) * 100;
+const money = v => (v < 0 ? "−$" : "$") + Math.abs(Math.round(v)).toLocaleString("en-US");
+const pct = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1) + "%";
+function bar(cls, v) {
+  const a = pos(Math.min(v, 0)), b = pos(Math.max(v, 0));
+  const lbl = v >= 0 ? `left:calc(${b}% + 6px)` : `left:calc(${b}% + 6px)`;
+  return `<div class="bar ${cls}"><s class="${v < 0 ? "neg" : ""}" style="left:${a}%;width:${Math.max(b - a, 0.6)}%"></s><em style="${lbl}">${pct(v)}</em></div>`;
+}
+document.getElementById("ledger").innerHTML = BOTS.map(([n, m, f, r, A, B2]) => { const a2 = A - 100000, b2 = B2 - 100000; return `
+  <div class="row">
+    <div class="name"><b>${n}</b><span>${m}</span></div>
+    <div class="bars"><div class="zero" style="left:${pos(0)}%"></div>${bar("full", f)}${bar("red", r)}</div>
+    <div class="gain"><b>+${Math.round((b2 / a2 - 1) * 100)}%</b><span>more profit, full test</span></div>
+  </div>`; }).join("");
+document.getElementById("since").innerHTML = BOTS.map(([n, , , , a, b, s]) => `
+  <tr><td>${n}</td><td class="m">${s}</td><td class="m">${money(a)}</td><td class="m">${money(b)}</td><td class="up">+${Math.round(((b - 100000) / (a - 100000) - 1) * 100)}% profit</td></tr>`).join("");
+</script>

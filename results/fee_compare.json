@@ -1,0 +1,283 @@
+{
+ "Breakout Hunter": {
+  "markets": [
+   "binance|BTCUSDT",
+   "binance|ETHUSDT",
+   "binance|SOLUSDT"
+  ],
+  "tf": "4h",
+  "full": {
+   "trades": 682,
+   "per_month": 8.2,
+   "years": 6.9,
+   "net_pct": 517.4,
+   "cagr_pct": 30.2,
+   "dd_pct": -31.0,
+   "fees_usd": 40582.0,
+   "funding_usd": 19811.0,
+   "l12_net_pct": 13.9,
+   "l12_dd_pct": -31.0,
+   "l12_trades": 102,
+   "l12_fees_usd": 9869.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27"
+  },
+  "half": {
+   "trades": 682,
+   "per_month": 8.2,
+   "years": 6.9,
+   "net_pct": 571.9,
+   "cagr_pct": 31.8,
+   "dd_pct": -30.7,
+   "fees_usd": 21498.0,
+   "funding_usd": 10299.0,
+   "l12_net_pct": 14.8,
+   "l12_dd_pct": -30.7,
+   "l12_trades": 102,
+   "l12_fees_usd": 5350.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27"
+  }
+ },
+ "Trend Rider": {
+  "markets": [
+   "binance|BTCUSDT",
+   "binance|ETHUSDT",
+   "binance|SOLUSDT"
+  ],
+  "tf": "4h",
+  "full": {
+   "trades": 816,
+   "per_month": 9.8,
+   "years": 6.9,
+   "net_pct": 188.8,
+   "cagr_pct": 16.6,
+   "dd_pct": -22.4,
+   "fees_usd": 20260.0,
+   "funding_usd": 3123.0,
+   "l12_net_pct": 6.4,
+   "l12_dd_pct": -21.6,
+   "l12_trades": 126,
+   "l12_fees_usd": 5173.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27"
+  },
+  "half": {
+   "trades": 816,
+   "per_month": 9.8,
+   "years": 6.9,
+   "net_pct": 206.9,
+   "cagr_pct": 17.6,
+   "dd_pct": -21.6,
+   "fees_usd": 10482.0,
+   "funding_usd": 1613.0,
+   "l12_net_pct": 7.6,
+   "l12_dd_pct": -20.9,
+   "l12_trades": 126,
+   "l12_fees_usd": 2733.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27"
+  }
+ },
+ "Index Dip Buyer": {
+  "markets": [
+   "hyperliquid|xyz:SP500",
+   "composite|XYZ100"
+  ],
+  "tf": "15m",
+  "full": {
+   "trades": 273,
+   "per_month": 1.4,
+   "years": 15.9,
+   "net_pct": 108.8,
+   "cagr_pct": 4.7,
+   "dd_pct": -32.3,
+   "fees_usd": 1854.0,
+   "funding_usd": 52924.0,
+   "l12_net_pct": 11.7,
+   "l12_dd_pct": -10.1,
+   "l12_trades": 26,
+   "l12_fees_usd": 258.0,
+   "start": "2010-11-14",
+   "end": "2026-10-23"
+  },
+  "half": {
+   "trades": 273,
+   "per_month": 1.4,
+   "years": 15.9,
+   "net_pct": 155.2,
+   "cagr_pct": 6.1,
+   "dd_pct": -28.7,
+   "fees_usd": 1033.0,
+   "funding_usd": 29550.0,
+   "l12_net_pct": 14.0,
+   "l12_dd_pct": -9.7,
+   "l12_trades": 26,
+   "l12_fees_usd": 156.0,
+   "start": "2010-11-14",
+   "end": "2026-10-23"
+  }
+ },
+ "Alt Breakout Hunter": {
+  "markets": [
+   "binance|BNBUSDT",
+   "binance|XRPUSDT",
+   "binance|DOGEUSDT",
+   "binance|ADAUSDT",
+   "binance|AVAXUSDT",
+   "binance|LINKUSDT",
+   "binance|LTCUSDT"
+  ],
+  "tf": "4h",
+  "full": {
+   "trades": 1611,
+   "per_month": 19.5,
+   "years": 6.9,
+   "net_pct": 515.7,
+   "cagr_pct": 30.2,
+   "dd_pct": -35.0,
+   "fees_usd": 42001.0,
+   "funding_usd": 9105.0,
+   "l12_net_pct": -1.3,
+   "l12_dd_pct": -29.8,
+   "l12_trades": 266,
+   "l12_fees_usd": 13329.0,
+   "start": "2020-01-06",
+   "end": "2026-11-27"
+  },
+  "half": {
+   "trades": 1611,
+   "per_month": 19.5,
+   "years": 6.9,
+   "net_pct": 560.8,
+   "cagr_pct": 31.5,
+   "dd_pct": -34.6,
+   "fees_usd": 22010.0,
+   "funding_usd": 4666.0,
+   "l12_net_pct": -0.5,
+   "l12_dd_pct": -29.4,
+   "l12_trades": 266,
+   "l12_fees_usd": 7120.0,
+   "start": "2020-01-06",
+   "end": "2026-11-27"
+  }
+ },
+ "Big Tech Dip Buyer": {
+  "markets": [
+   "hyperliquid|xyz:AAPL",
+   "hyperliquid|xyz:AMZN",
+   "hyperliquid|xyz:MSFT"
+  ],
+  "tf": "1d",
+  "full": {
+   "trades": 433,
+   "per_month": 2.1,
+   "years": 16.9,
+   "net_pct": 112.7,
+   "cagr_pct": 4.6,
+   "dd_pct": -19.6,
+   "fees_usd": 1734.0,
+   "funding_usd": 48850.0,
+   "l12_net_pct": 11.3,
+   "l12_dd_pct": -6.8,
+   "l12_trades": 34,
+   "l12_fees_usd": 166.0,
+   "start": "2010-01-04",
+   "end": "2026-11-27"
+  },
+  "half": {
+   "trades": 433,
+   "per_month": 2.1,
+   "years": 16.9,
+   "net_pct": 149.1,
+   "cagr_pct": 5.6,
+   "dd_pct": -18.9,
+   "fees_usd": 949.0,
+   "funding_usd": 26721.0,
+   "l12_net_pct": 12.5,
+   "l12_dd_pct": -6.3,
+   "l12_trades": 34,
+   "l12_fees_usd": 96.0,
+   "start": "2010-01-04",
+   "end": "2026-11-27"
+  }
+ },
+ "Turn of the Month (Half Size)": {
+  "markets": [
+   "hyperliquid|xyz:SP500",
+   "composite|XYZ100"
+  ],
+  "tf": "15m",
+  "full": {
+   "trades": 380,
+   "per_month": 2.0,
+   "years": 15.9,
+   "net_pct": 39.3,
+   "cagr_pct": 2.1,
+   "dd_pct": -21.6,
+   "fees_usd": 1039.0,
+   "funding_usd": 38330.0,
+   "l12_net_pct": 11.7,
+   "l12_dd_pct": -4.9,
+   "l12_trades": 26,
+   "l12_fees_usd": 85.0,
+   "start": "2010-11-14",
+   "end": "2026-10-23"
+  },
+  "half": {
+   "trades": 380,
+   "per_month": 2.0,
+   "years": 15.9,
+   "net_pct": 66.3,
+   "cagr_pct": 3.2,
+   "dd_pct": -18.6,
+   "fees_usd": 567.0,
+   "funding_usd": 21050.0,
+   "l12_net_pct": 13.0,
+   "l12_dd_pct": -4.7,
+   "l12_trades": 26,
+   "l12_fees_usd": 50.0,
+   "start": "2010-11-14",
+   "end": "2026-10-23"
+  }
+ },
+ "Trend Hold (Half Size)": {
+  "markets": [
+   "binance|BTCUSDT",
+   "binance|ETHUSDT"
+  ],
+  "tf": "1d",
+  "full": {
+   "trades": 197,
+   "per_month": 2.4,
+   "years": 6.9,
+   "net_pct": 329.6,
+   "cagr_pct": 23.5,
+   "dd_pct": -31.5,
+   "fees_usd": 8759.0,
+   "funding_usd": 53452.0,
+   "l12_net_pct": 0.5,
+   "l12_dd_pct": -11.7,
+   "l12_trades": 28,
+   "l12_fees_usd": 1713.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27"
+  },
+  "half": {
+   "trades": 197,
+   "per_month": 2.4,
+   "years": 6.9,
+   "net_pct": 377.6,
+   "cagr_pct": 25.4,
+   "dd_pct": -30.9,
+   "fees_usd": 4675.0,
+   "funding_usd": 28393.0,
+   "l12_net_pct": 1.8,
+   "l12_dd_pct": -11.5,
+   "l12_trades": 28,
+   "l12_fees_usd": 945.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27"
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "name": "Noise Band",
+ "blurb": "Trades a breakout from the day's normal range in the New York session (the idea that tested best in our earlier research).",
+ "rules": [
+  "15m bars, New York cash session 9:30-16:00, weekdays. For every time of day, the band is the 9:30 open \u00b1 the average move from the open at that time over the last 14 sessions.",
+  "Checked every 30 minutes from 10:00: long when price closes above the band, short below it. One trade a day.",
+  "Stop: the band edge or the session VWAP, whichever is tighter, updated every bar. Closed at 16:00. Risk 1% per trade, max 3x leverage."
+ ],
+ "tf": "15m",
+ "markets": [
+  "ostium|DJI",
+  "hyperliquid|xyz:SP500",
+  "binance|BTCUSDT"
+ ],
+ "all": {
+  "trades": 1744,
+  "trades_per_month": 21.0,
+  "win_rate": 18.1,
+  "profit_factor": 0.77,
+  "avg_R": -0.585,
+  "net_pct": -84.4,
+  "cagr_pct": -23.6,
+  "max_dd_pct": -88.8,
+  "sharpe": -0.8,
+  "fees_usd": 101265.0,
+  "funding_usd": 120.0,
+  "start": "2020-01-01",
+  "end": "2026-11-27"
+ },
+ "last_12_months": {
+  "trades": 400,
+  "trades_per_month": 33.4,
+  "win_rate": 18.8,
+  "profit_factor": 0.65,
+  "avg_R": -0.538,
+  "net_pct": -39.2,
+  "cagr_pct": -39.2,
+  "max_dd_pct": -55.4,
+  "sharpe": -1.61,
+  "fees_usd": 6505.0,
+  "funding_usd": 38.0,
+  "start": "2025-11-27",
+  "end": "2026-11-27"
+ },
+ "by_year": {
+  "2020": -30.6,
+  "2021": -22.9,
+  "2022": -22.3,
+  "2023": -24.8,
+  "2024": 8.5,
+  "2025": -21.3,
+  "2026": -41.6
+ },
+ "by_market": {
+  "ostium|DJI": {
+   "trades": 288,
+   "trades_per_month": 3.5,
+   "win_rate": 24.0,
+   "profit_factor": 1.0,
+   "avg_R": -0.159,
+   "net_pct": -84.4,
+   "cagr_pct": -23.6,
+   "max_dd_pct": -88.8,
+   "sharpe": -0.8,
+   "fees_usd": 898.0,
+   "funding_usd": 0.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -75.0
+  },
+  "hyperliquid|xyz:SP500": {
+   "trades": 21,
+   "trades_per_month": 0.3,
+   "win_rate": 33.3,
+   "profit_factor": 2.23,
+   "avg_R": -0.209,
+   "net_pct": -84.4,
+   "cagr_pct": -23.6,
+   "max_dd_pct": -88.8,
+   "sharpe": -0.8,
+   "fees_usd": 45.0,
+   "funding_usd": 0.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": 736.0
+  },
+  "binance|BTCUSDT": {
+   "trades": 1435,
+   "trades_per_month": 17.3,
+   "win_rate": 16.7,
+   "profit_factor": 0.76,
+   "avg_R": -0.676,
+   "net_pct": -84.4,
+   "cagr_pct": -23.6,
+   "max_dd_pct": -88.8,
+   "sharpe": -0.8,
+   "fees_usd": 100321.0,
+   "funding_usd": 120.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -85044.0
+  }
+ }
+}

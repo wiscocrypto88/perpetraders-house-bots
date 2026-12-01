@@ -1,0 +1,7 @@
+event,tf,horizon,direction,n,gross_pct,net_reduced_pct,net_normal_pct,t,coins_pos,years_pos,CANDIDATE
+BTC leads alts,5m,1h,reversal,103217,0.023,-0.027,-0.057,5.78,7/7,5/6,False
+BTC leads alts,5m,4h,reversal,54811,0.029,-0.021,-0.051,2.89,6/7,5/6,False
+BTC leads alts,5m,15m,reversal,139670,0.002,-0.048,-0.078,0.86,4/7,4/6,False
+BTC leads alts,5m,15m,continuation,139670,-0.002,-0.052,-0.082,-0.86,3/7,2/6,False
+BTC leads alts,5m,4h,continuation,54811,-0.029,-0.079,-0.109,-2.89,1/7,1/6,False
+BTC leads alts,5m,1h,continuation,103217,-0.023,-0.073,-0.103,-5.78,0/7,1/6,False

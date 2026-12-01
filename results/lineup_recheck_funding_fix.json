@@ -1,0 +1,130 @@
+{
+ "Breakout Hunter": {
+  "design": {
+   "trades": 571,
+   "trades_per_month": 8.2,
+   "win_rate": 34.0,
+   "profit_factor": 1.41,
+   "avg_R": 0.35,
+   "net_pct": 426.4,
+   "cagr_pct": 33.0,
+   "max_dd_pct": -23.2,
+   "sharpe": 1.11,
+   "fees_usd": 30108.0,
+   "funding_usd": 22899.0,
+   "start": "2020-01-01",
+   "end": "2025-10-31"
+  },
+  "holdout": {
+   "trades": 111,
+   "trades_per_month": 8.6,
+   "win_rate": 28.8,
+   "profit_factor": 1.26,
+   "avg_R": 0.208,
+   "net_pct": 17.3,
+   "cagr_pct": 16.1,
+   "max_dd_pct": -31.0,
+   "sharpe": 0.63,
+   "fees_usd": 10474.0,
+   "funding_usd": -3088.0,
+   "start": "2025-11-01",
+   "end": "2026-11-27"
+  }
+ },
+ "Trend Rider": {
+  "design": {
+   "trades": 688,
+   "trades_per_month": 9.8,
+   "win_rate": 38.7,
+   "profit_factor": 1.41,
+   "avg_R": 0.159,
+   "net_pct": 167.5,
+   "cagr_pct": 18.4,
+   "max_dd_pct": -15.7,
+   "sharpe": 1.04,
+   "fees_usd": 15034.0,
+   "funding_usd": 2809.0,
+   "start": "2020-01-01",
+   "end": "2025-10-31"
+  },
+  "holdout": {
+   "trades": 128,
+   "trades_per_month": 10.0,
+   "win_rate": 31.2,
+   "profit_factor": 1.16,
+   "avg_R": 0.086,
+   "net_pct": 8.0,
+   "cagr_pct": 7.4,
+   "max_dd_pct": -21.6,
+   "sharpe": 0.42,
+   "fees_usd": 5226.0,
+   "funding_usd": 314.0,
+   "start": "2025-11-01",
+   "end": "2026-11-27"
+  }
+ },
+ "Index Dip Buyer": {
+  "design": {
+   "trades": 247,
+   "trades_per_month": 1.4,
+   "win_rate": 69.2,
+   "profit_factor": 1.41,
+   "avg_R": 0.066,
+   "net_pct": 86.9,
+   "cagr_pct": 4.3,
+   "max_dd_pct": -32.3,
+   "sharpe": 0.47,
+   "fees_usd": 1595.0,
+   "funding_usd": 45008.0,
+   "start": "2010-11-14",
+   "end": "2025-10-31"
+  },
+  "holdout": {
+   "trades": 26,
+   "trades_per_month": 2.2,
+   "win_rate": 69.2,
+   "profit_factor": 2.26,
+   "avg_R": 0.13,
+   "net_pct": 11.7,
+   "cagr_pct": 12.1,
+   "max_dd_pct": -10.1,
+   "sharpe": 0.81,
+   "fees_usd": 258.0,
+   "funding_usd": 7916.0,
+   "start": "2025-11-02",
+   "end": "2026-10-23"
+  }
+ },
+ "Alt Breakout Hunter": {
+  "design": {
+   "trades": 1326,
+   "trades_per_month": 19.0,
+   "win_rate": 31.4,
+   "profit_factor": 1.41,
+   "avg_R": 0.339,
+   "net_pct": 505.6,
+   "cagr_pct": 36.3,
+   "max_dd_pct": -35.0,
+   "sharpe": 1.11,
+   "fees_usd": 28096.0,
+   "funding_usd": 14088.0,
+   "start": "2020-01-06",
+   "end": "2025-10-31"
+  },
+  "holdout": {
+   "trades": 285,
+   "trades_per_month": 22.2,
+   "win_rate": 27.7,
+   "profit_factor": 1.01,
+   "avg_R": 0.043,
+   "net_pct": 1.7,
+   "cagr_pct": 1.6,
+   "max_dd_pct": -29.8,
+   "sharpe": 0.21,
+   "fees_usd": 13905.0,
+   "funding_usd": -4983.0,
+   "start": "2025-11-01",
+   "end": "2026-11-27"
+  }
+ }
+}

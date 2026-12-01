@@ -1,0 +1,87 @@
+{
+ "name": "Range Rider",
+ "blurb": "Buys the bottom and sells the top of sideways markets, and stands aside when a trend starts.",
+ "rules": [
+  "1h bars, Bollinger Bands (20, 2). Only trades while the 4h ADX(14) is below 20 (no trend).",
+  "Long on a close below the lower band, short above the upper band.",
+  "Target: the middle band (follows it every bar). Stop 1.5 ATR(14) beyond entry. Closes everything if the 4h ADX climbs above 25. Risk 1%."
+ ],
+ "tf": "1h",
+ "markets": [
+  "binance|BTCUSDT",
+  "binance|ETHUSDT"
+ ],
+ "all": {
+  "trades": 2712,
+  "trades_per_month": 32.7,
+  "win_rate": 45.5,
+  "profit_factor": 0.63,
+  "avg_R": -0.196,
+  "net_pct": -99.6,
+  "cagr_pct": -54.7,
+  "max_dd_pct": -99.6,
+  "sharpe": -3.35,
+  "fees_usd": 23302.0,
+  "funding_usd": -158.0,
+  "start": "2020-01-01",
+  "end": "2026-11-27"
+ },
+ "last_12_months": {
+  "trades": 396,
+  "trades_per_month": 33.0,
+  "win_rate": 47.2,
+  "profit_factor": 0.7,
+  "avg_R": -0.173,
+  "net_pct": -50.9,
+  "cagr_pct": -51.0,
+  "max_dd_pct": -52.2,
+  "sharpe": -2.84,
+  "fees_usd": 189.0,
+  "funding_usd": -3.0,
+  "start": "2025-11-27",
+  "end": "2026-11-27"
+ },
+ "by_year": {
+  "2020": -49.9,
+  "2021": -60.4,
+  "2022": -40.0,
+  "2023": -64.5,
+  "2024": -60.1,
+  "2025": -49.1,
+  "2026": -50.9
+ },
+ "by_market": {
+  "binance|BTCUSDT": {
+   "trades": 1288,
+   "trades_per_month": 15.5,
+   "win_rate": 44.7,
+   "profit_factor": 0.62,
+   "avg_R": -0.223,
+   "net_pct": -99.6,
+   "cagr_pct": -54.7,
+   "max_dd_pct": -99.6,
+   "sharpe": -3.35,
+   "fees_usd": 12933.0,
+   "funding_usd": -183.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -49534.0
+  },
+  "binance|ETHUSDT": {
+   "trades": 1424,
+   "trades_per_month": 17.2,
+   "win_rate": 46.2,
+   "profit_factor": 0.65,
+   "avg_R": -0.172,
+   "net_pct": -99.6,
+   "cagr_pct": -54.7,
+   "max_dd_pct": -99.6,
+   "sharpe": -3.35,
+   "fees_usd": 10370.0,
+   "funding_usd": 25.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -50046.0
+  }
+ }
+}

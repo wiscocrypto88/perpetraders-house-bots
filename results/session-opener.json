@@ -1,0 +1,121 @@
+{
+ "name": "Session Opener",
+ "blurb": "Trades the breakout of the New York opening range.",
+ "rules": [
+  "15m bars, New York time, weekdays. Opening range = the high and low of 9:30-10:00.",
+  "From 10:00, the first 15m close above the range goes long, below it goes short. One trade a day.",
+  "Stop: the other side of the range. Target: 2x the range. Closed at 16:00. Risk 1%, max 3x leverage."
+ ],
+ "tf": "15m",
+ "markets": [
+  "binance|BTCUSDT",
+  "binance|XAUUSDT",
+  "ostium|DJI",
+  "hyperliquid|xyz:SP500"
+ ],
+ "all": {
+  "trades": 2460,
+  "trades_per_month": 29.7,
+  "win_rate": 45.9,
+  "profit_factor": 1.02,
+  "avg_R": 0.013,
+  "net_pct": 30.3,
+  "cagr_pct": 3.9,
+  "max_dd_pct": -48.2,
+  "sharpe": 0.31,
+  "fees_usd": 169702.0,
+  "funding_usd": -64.0,
+  "start": "2020-01-01",
+  "end": "2026-11-27"
+ },
+ "last_12_months": {
+  "trades": 776,
+  "trades_per_month": 64.7,
+  "win_rate": 44.3,
+  "profit_factor": 0.91,
+  "avg_R": -0.034,
+  "net_pct": -22.4,
+  "cagr_pct": -22.4,
+  "max_dd_pct": -45.7,
+  "sharpe": -0.94,
+  "fees_usd": 34437.0,
+  "funding_usd": 168.0,
+  "start": "2025-11-27",
+  "end": "2026-11-27"
+ },
+ "by_year": {
+  "2020": -3.7,
+  "2021": 8.9,
+  "2022": 24.4,
+  "2023": 22.3,
+  "2024": 19.5,
+  "2025": -5.2,
+  "2026": -27.9
+ },
+ "by_market": {
+  "binance|BTCUSDT": {
+   "trades": 1745,
+   "trades_per_month": 21.1,
+   "win_rate": 46.5,
+   "profit_factor": 1.07,
+   "avg_R": 0.034,
+   "net_pct": 30.3,
+   "cagr_pct": 3.9,
+   "max_dd_pct": -48.2,
+   "sharpe": 0.31,
+   "fees_usd": 155895.0,
+   "funding_usd": -64.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": 70201.0
+  },
+  "binance|XAUUSDT": {
+   "trades": 245,
+   "trades_per_month": 3.0,
+   "win_rate": 43.3,
+   "profit_factor": 0.92,
+   "avg_R": -0.041,
+   "net_pct": 30.3,
+   "cagr_pct": 3.9,
+   "max_dd_pct": -48.2,
+   "sharpe": 0.31,
+   "fees_usd": 6619.0,
+   "funding_usd": 0.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -11518.0
+  },
+  "ostium|DJI": {
+   "trades": 434,
+   "trades_per_month": 5.2,
+   "win_rate": 45.2,
+   "profit_factor": 0.88,
+   "avg_R": -0.039,
+   "net_pct": 30.3,
+   "cagr_pct": 3.9,
+   "max_dd_pct": -48.2,
+   "sharpe": 0.31,
+   "fees_usd": 6735.0,
+   "funding_usd": 0.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -29590.0
+  },
+  "hyperliquid|xyz:SP500": {
+   "trades": 36,
+   "trades_per_month": 0.4,
+   "win_rate": 41.7,
+   "profit_factor": 1.08,
+   "avg_R": -0.001,
+   "net_pct": 30.3,
+   "cagr_pct": 3.9,
+   "max_dd_pct": -48.2,
+   "sharpe": 0.31,
+   "fees_usd": 453.0,
+   "funding_usd": 0.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": 1168.0
+  }
+ }
+}

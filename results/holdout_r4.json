@@ -1,0 +1,47 @@
+{
+ "Big Tech Dip Buyer": {
+  "trades": 37,
+  "trades_per_month": 2.9,
+  "win_rate": 62.2,
+  "profit_factor": 1.3,
+  "avg_R": 0.02,
+  "net_pct": 5.1,
+  "cagr_pct": 4.8,
+  "max_dd_pct": -10.4,
+  "sharpe": 0.61,
+  "fees_usd": 180.0,
+  "funding_usd": 4748.0,
+  "start": "2025-11-03",
+  "end": "2026-11-27"
+ },
+ "Macro Trend Rider": {
+  "trades": 67,
+  "trades_per_month": 5.2,
+  "win_rate": 37.3,
+  "profit_factor": 0.96,
+  "avg_R": -0.007,
+  "net_pct": -0.9,
+  "cagr_pct": -0.8,
+  "max_dd_pct": -6.3,
+  "sharpe": -0.18,
+  "fees_usd": 86.0,
+  "funding_usd": 33.0,
+  "start": "2025-11-03",
+  "end": "2026-11-27"
+ },
+ "Gold Dip Buyer": {
+  "trades": 6,
+  "trades_per_month": 0.5,
+  "win_rate": 50.0,
+  "profit_factor": 0.7,
+  "avg_R": -0.069,
+  "net_pct": -4.0,
+  "cagr_pct": -3.7,
+  "max_dd_pct": -14.6,
+  "sharpe": -0.35,
+  "fees_usd": 59.0,
+  "funding_usd": 0.0,
+  "start": "2025-11-03",
+  "end": "2026-11-27"
+ }
+}

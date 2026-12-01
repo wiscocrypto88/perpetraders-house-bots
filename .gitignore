@@ -1,0 +1,10 @@
+.env
+data/
+logs/
+state/
+__pycache__/
+sandbox_accounts.json
+results/design/
+results/*_trades.csv
+results/*_equity.csv
+*.log

@@ -1,0 +1,104 @@
+{
+ "name": "Squeeze Breakout",
+ "blurb": "Waits for the market to go quiet, then jumps on the move when it wakes up.",
+ "rules": [
+  "1h bars. Squeeze = Bollinger Bands (20, 2) inside Keltner Channels (20 EMA, 1.5 ATR).",
+  "When a squeeze ends: long if the close is above the middle band and up over 12 bars, short if below and down.",
+  "Stop 2 ATR(14), then a 2.5 ATR trailing stop. Closed after 48 hours. Risk 1%."
+ ],
+ "tf": "1h",
+ "markets": [
+  "binance|BTCUSDT",
+  "binance|ETHUSDT",
+  "binance|SOLUSDT"
+ ],
+ "all": {
+  "trades": 4063,
+  "trades_per_month": 49.0,
+  "win_rate": 36.0,
+  "profit_factor": 1.06,
+  "avg_R": 0.036,
+  "net_pct": 160.1,
+  "cagr_pct": 14.8,
+  "max_dd_pct": -42.5,
+  "sharpe": 0.54,
+  "fees_usd": 249520.0,
+  "funding_usd": 3358.0,
+  "start": "2020-01-01",
+  "end": "2026-11-27"
+ },
+ "last_12_months": {
+  "trades": 606,
+  "trades_per_month": 50.5,
+  "win_rate": 35.3,
+  "profit_factor": 1.07,
+  "avg_R": 0.042,
+  "net_pct": 17.1,
+  "cagr_pct": 17.2,
+  "max_dd_pct": -27.8,
+  "sharpe": 0.6,
+  "fees_usd": 56918.0,
+  "funding_usd": 973.0,
+  "start": "2025-11-27",
+  "end": "2026-11-27"
+ },
+ "by_year": {
+  "2020": 30.1,
+  "2021": 19.1,
+  "2022": -4.3,
+  "2023": -14.7,
+  "2024": 23.0,
+  "2025": 14.1,
+  "2026": 46.4
+ },
+ "by_market": {
+  "binance|BTCUSDT": {
+   "trades": 1456,
+   "trades_per_month": 17.6,
+   "win_rate": 34.1,
+   "profit_factor": 0.97,
+   "avg_R": -0.001,
+   "net_pct": 160.1,
+   "cagr_pct": 14.8,
+   "max_dd_pct": -42.5,
+   "sharpe": 0.54,
+   "fees_usd": 115052.0,
+   "funding_usd": 1692.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -29410.0
+  },
+  "binance|ETHUSDT": {
+   "trades": 1415,
+   "trades_per_month": 17.1,
+   "win_rate": 36.3,
+   "profit_factor": 1.08,
+   "avg_R": 0.049,
+   "net_pct": 160.1,
+   "cagr_pct": 14.8,
+   "max_dd_pct": -42.5,
+   "sharpe": 0.54,
+   "fees_usd": 83435.0,
+   "funding_usd": 1579.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": 77095.0
+  },
+  "binance|SOLUSDT": {
+   "trades": 1192,
+   "trades_per_month": 14.4,
+   "win_rate": 38.2,
+   "profit_factor": 1.14,
+   "avg_R": 0.068,
+   "net_pct": 160.1,
+   "cagr_pct": 14.8,
+   "max_dd_pct": -42.5,
+   "sharpe": 0.54,
+   "fees_usd": 51033.0,
+   "funding_usd": 87.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": 112231.0
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "name": "Dip Buyer",
+ "blurb": "Buys sharp short-term dips, but only while the bigger trend is up.",
+ "rules": [
+  "1h bars, long only. Uptrend = close above the 200-bar SMA.",
+  "Buy when RSI(2) drops below 10 in an uptrend.",
+  "Exit when the close gets back above the 5-bar SMA, or after 48 hours. Stop 3 ATR(14). Risk 1%."
+ ],
+ "tf": "1h",
+ "markets": [
+  "binance|BTCUSDT",
+  "binance|ETHUSDT",
+  "binance|SOLUSDT"
+ ],
+ "all": {
+  "trades": 3879,
+  "trades_per_month": 46.8,
+  "win_rate": 63.5,
+  "profit_factor": 0.9,
+  "avg_R": -0.019,
+  "net_pct": -55.3,
+  "cagr_pct": -11.0,
+  "max_dd_pct": -66.1,
+  "sharpe": -0.86,
+  "fees_usd": 74323.0,
+  "funding_usd": 5522.0,
+  "start": "2020-01-01",
+  "end": "2026-11-27"
+ },
+ "last_12_months": {
+  "trades": 503,
+  "trades_per_month": 41.9,
+  "win_rate": 55.3,
+  "profit_factor": 0.68,
+  "avg_R": -0.056,
+  "net_pct": -25.3,
+  "cagr_pct": -25.3,
+  "max_dd_pct": -26.5,
+  "sharpe": -2.42,
+  "fees_usd": 7569.0,
+  "funding_usd": 545.0,
+  "start": "2025-11-27",
+  "end": "2026-11-27"
+ },
+ "by_year": {
+  "2020": 16.0,
+  "2021": -3.0,
+  "2022": -18.6,
+  "2023": -10.4,
+  "2024": -18.1,
+  "2025": -16.8,
+  "2026": -20.1
+ },
+ "by_market": {
+  "binance|BTCUSDT": {
+   "trades": 1363,
+   "trades_per_month": 16.4,
+   "win_rate": 62.9,
+   "profit_factor": 0.81,
+   "avg_R": -0.035,
+   "net_pct": -55.3,
+   "cagr_pct": -11.0,
+   "max_dd_pct": -66.1,
+   "sharpe": -0.86,
+   "fees_usd": 35042.0,
+   "funding_usd": 2587.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -38505.0
+  },
+  "binance|ETHUSDT": {
+   "trades": 1348,
+   "trades_per_month": 16.3,
+   "win_rate": 63.6,
+   "profit_factor": 0.84,
+   "avg_R": -0.028,
+   "net_pct": -55.3,
+   "cagr_pct": -11.0,
+   "max_dd_pct": -66.1,
+   "sharpe": -0.86,
+   "fees_usd": 25823.0,
+   "funding_usd": 1844.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": -31663.0
+  },
+  "binance|SOLUSDT": {
+   "trades": 1168,
+   "trades_per_month": 14.1,
+   "win_rate": 64.1,
+   "profit_factor": 1.11,
+   "avg_R": 0.008,
+   "net_pct": -55.3,
+   "cagr_pct": -11.0,
+   "max_dd_pct": -66.1,
+   "sharpe": -0.86,
+   "fees_usd": 13458.0,
+   "funding_usd": 1091.0,
+   "start": "2020-01-01",
+   "end": "2026-11-27",
+   "net_usd": 14837.0
+  }
+ }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Reduced Fees Flyer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root { --ink:#0d1117; --panel:#151b23; --line:#263040; --fg:#e8edf3; --muted:#8e9aab; --accent:#48c9b0; --warm:#d9a35f; --neg:#e5737a;
+  --display:"Archivo","Arial Narrow",sans-serif; --mono:"JetBrains Mono",Consolas,monospace; }
+* { box-sizing:border-box; margin:0; }
+html, body { width:1080px; height:1350px; background:var(--ink); color:var(--fg); font-family:var(--display); overflow:hidden; }
+.f { width:1080px; height:1350px; padding:64px 72px 56px; display:flex; flex-direction:column; gap:24px; position:relative; }
+.f::before { content:""; position:absolute; inset:0; background:
+  radial-gradient(760px 460px at 8% -8%, rgba(72,201,176,.15), transparent 70%),
+  repeating-linear-gradient(0deg, transparent 0 59px, rgba(255,255,255,.025) 59px 60px); pointer-events:none; }
+.f > * { position:relative; }
+.top { display:flex; justify-content:space-between; align-items:baseline; }
+.brand { font-stretch:122%; font-weight:800; font-size:30px; letter-spacing:.04em; }
+.tag { font-family:var(--mono); font-size:17px; letter-spacing:.16em; color:var(--accent); text-transform:uppercase; }
+h1 { font-stretch:108%; font-weight:800; font-size:84px; line-height:.98; letter-spacing:-.015em; }
+h1 em { font-style:normal; color:var(--accent); }
+.lede { font-size:26px; line-height:1.4; color:var(--muted); max-width:880px; }
+.addon { display:flex; gap:22px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:22px 26px; }
+.toggle { flex:none; width:74px; height:40px; border-radius:20px; background:var(--accent); position:relative; }
+.toggle::after { content:""; position:absolute; top:5px; right:5px; width:30px; height:30px; border-radius:50%; background:var(--ink); }
+.addon p { font-size:21px; color:var(--muted); line-height:1.4; }
+.addon strong { color:var(--fg); }
+.stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.stat { border:1px dashed var(--line); border-radius:14px; padding:18px 20px; }
+.stat b { display:block; font-family:var(--mono); font-weight:600; font-size:40px; color:var(--accent); }
+.stat span { font-size:19px; color:var(--muted); line-height:1.3; }
+.list h2 { font-size:30px; font-weight:700; margin-bottom:8px; display:flex; justify-content:space-between; align-items:baseline; }
+.list h2 span { font-family:var(--mono); font-size:15px; color:var(--muted); font-weight:400; letter-spacing:.06em; }
+.r { display:grid; grid-template-columns:1fr 150px 150px 190px; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--line); }
+.r b { font-size:24px; font-weight:650; }
+.r span { font-family:var(--mono); font-size:21px; text-align:right; font-variant-numeric:tabular-nums; }
+.r .w { color:var(--warm); } .r .y { color:var(--accent); } .r .g { color:var(--accent); font-weight:600; }
+.hd span, .hd b { font-family:var(--mono); font-size:14px !important; color:var(--muted) !important; letter-spacing:.1em; text-transform:uppercase; font-weight:400 !important; }
+.fine { margin-top:auto; font-size:13.5px; color:var(--muted); line-height:1.45; }
+</style></head>
+<body><div class="f">
+  <div class="top"><div class="brand">PERPETRADERS</div><div class="tag">House bots · Reduced Fees</div></div>
+  <h1>Same bots.<br>Same trades.<br><em>Half the fees.</em></h1>
+  <p class="lede">We reran every house bot with MFP's Reduced Fees add-on switched on. Every single one did better.</p>
+  <div class="addon"><div class="toggle"></div>
+    <p><strong>Reduced Fees</strong> at checkout: 50% off commissions <strong>and</strong> swap (funding) fees on the account. Costs 10% of the challenge price, $10 minimum.</p></div>
+  <div class="stats">
+    <div class="stat"><b>+27%</b><span>more profit on average, across all 7 bots</span></div>
+    <div class="stat"><b>up to +69%</b><span>more profit on a single bot</span></div>
+    <div class="stat"><b>7 / 7</b><span>bots that did better</span></div>
+  </div>
+  <div class="list">
+    <h2>Total return, full test <span>$100K START · BACKTEST</span></h2>
+    <div class="r hd"><b>Bot</b><span>Normal</span><span>Reduced</span><span>More profit</span></div>
+    <div class="r"><b>Turn of the Month</b><span class="w">+39%</span><span class="y">+66%</span><span class="g">+69%</span></div>
+    <div class="r"><b>Index Dip Buyer</b><span class="w">+109%</span><span class="y">+155%</span><span class="g">+43%</span></div>
+    <div class="r"><b>Big Tech Dip Buyer</b><span class="w">+113%</span><span class="y">+149%</span><span class="g">+32%</span></div>
+    <div class="r"><b>Trend Hold</b><span class="w">+330%</span><span class="y">+378%</span><span class="g">+15%</span></div>
+    <div class="r"><b>Breakout Hunter</b><span class="w">+517%</span><span class="y">+572%</span><span class="g">+11%</span></div>
+    <div class="r"><b>Trend Rider</b><span class="w">+189%</span><span class="y">+207%</span><span class="g">+10%</span></div>
+    <div class="r"><b>Alt Breakout Hunter</b><span class="w">+516%</span><span class="y">+561%</span><span class="g">+9%</span></div>
+  </div>
+  <p class="fine">Backtested results, not live trading, and past performance does not guarantee future returns. Normal costs: 3 bps per side on crypto commissions (0.25 on indices and stocks), 1 bp slippage, 0.01% funding every 8 hours. Reduced Fees halves commissions and funding; slippage is unchanged. Crypto bots tested Jan 2020 to Nov 2026, index and stock bots from 2010. "More profit" = profit with Reduced Fees divided by profit without, minus 1.</p>
+</div></body></html>
