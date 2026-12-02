@@ -28,8 +28,11 @@ For the marketplace's live track record this has to run 24/7 on a server, not a 
 
 ## Setup from GitHub
 
-- `live.py` and `data.py` use the Perpetraders Guard's MFP API client. Clone the Guard repo **next to** this one, in a
-  folder named `mfp-guard` (`../mfp-guard/guard.py`).
+- `live.py` and `data.py` use the Perpetraders Guard's MFP API client, so clone both side by side:
+  ```
+  git clone https://github.com/wiscocrypto88/PerpeTraders-Guard mfp-guard
+  git clone https://github.com/wiscocrypto88/perpetraders-house-bots mfp-bots
+  ```
 - Python 3.11+, with `pandas` and `numpy`.
 - `python data.py` downloads MFP's candle history into `data/`. It is not in the repo (about 1 GB).
 - Running the sandbox lineup: copy `sandbox_accounts.example.json` to `sandbox_accounts.json`, fill in your account ids
